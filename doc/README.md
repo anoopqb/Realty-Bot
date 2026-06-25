@@ -6,7 +6,9 @@ A FastAPI monorepo (Turbo) for property listings, backed by Supabase.
 
 ```
 property-bot/
-├── api/           # FastAPI backend
+├── apps/
+│   └── web/         # Next.js frontend
+├── api/             # FastAPI backend
 │   ├── main.py                # API entrypoint
 │   ├── seed.py                # Insert 100 fake properties via Faker
 │   └── enrich_search_text.py  # Generate search_text using local Ollama
@@ -14,6 +16,7 @@ property-bot/
 │   └── README.md              # This file
 ├── AGENTS.md                  # AI coding assistant instructions
 ├── package.json               # Turbo monorepo root
+├── turbo.json                 # Turbo pipeline config
 └── requirements.txt           # Python dependencies
 ```
 
