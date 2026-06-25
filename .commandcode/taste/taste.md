@@ -8,3 +8,7 @@
 # llm
 - Use Ollama with local models (e.g., gemma4:31b-cloud) to generate meaningful natural language text from column data rather than programmatic string generation. Confidence: 0.75
 
+# ui
+- Next.js frontend uses Shadcn/ui components; for any UI updates, use Shadcn components only. Confidence: 0.85
+- Use context7 MCP to fetch the latest Shadcn/ui documentation when making UI component updates. Confidence: 0.70
+
