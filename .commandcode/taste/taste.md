@@ -1,0 +1,10 @@
+# Taste (Continuously Learned by [CommandCode][cmd])
+
+[cmd]: https://commandcode.ai/
+
+# documentation
+- When adding a new feature or updating an existing one, update doc/README.md accordingly and ensure AGENTS.md indexes/references the documentation. Confidence: 0.70
+
+# llm
+- Use Ollama with local models (e.g., gemma4:31b-cloud) to generate meaningful natural language text from column data rather than programmatic string generation. Confidence: 0.75
+
