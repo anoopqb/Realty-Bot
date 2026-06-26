@@ -12,3 +12,6 @@
 - Next.js frontend uses Shadcn/ui components; for any UI updates, use Shadcn components only. Confidence: 0.85
 - Use context7 MCP to fetch the latest Shadcn/ui documentation when making UI component updates. Confidence: 0.70
 
+# architecture
+- Use FastAPI as BFF (Backend For Frontend) — all data access routes through FastAPI instead of connecting directly to Supabase from Next.js. Confidence: 0.50
+
