@@ -7,6 +7,7 @@
 
 # llm
 - Use Ollama with local models (e.g., gemma4:31b-cloud) to generate meaningful natural language text from column data rather than programmatic string generation. Confidence: 0.75
+- LLM-generated property descriptions must faithfully reflect the property's actual data — avoid labeling a property with features it doesn't have (e.g., don't call a non-luxury property "luxury"). Confidence: 0.75
 
 # ui
 - Next.js frontend uses Shadcn/ui components; for any UI updates, use Shadcn components only. Confidence: 0.85
