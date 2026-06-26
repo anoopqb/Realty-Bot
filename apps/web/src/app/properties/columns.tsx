@@ -19,6 +19,7 @@ export type Property = {
   new_development: boolean
   amenities: string[]
   search_text: string | null
+  created_at: string
 }
 
 function SortHeader({ label, column }: { label: string; column: any }) {
@@ -59,7 +60,12 @@ export const columns: ColumnDef<Property>[] = [
     accessorKey: "name",
     header: ({ column }) => <SortHeader label="Name" column={column} />,
     cell: ({ row }) => (
-      <div className="font-medium text-foreground">{row.getValue("name")}</div>
+      <Link
+        href={`/properties/${row.original.id}`}
+        className="font-medium text-foreground hover:text-primary transition-colors"
+      >
+        {row.getValue("name")}
+      </Link>
     ),
   },
   {
