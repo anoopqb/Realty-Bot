@@ -17,6 +17,8 @@ See @doc/README.md for project overview, database schema, and available workflow
 - API keys default to the Supabase project publishable key — override via `SUPABASE_URL`, `SUPABASE_KEY` env vars.
 - The web app uses Shadcn (Radix-Nova style) with Tailwind CSS v4.
 - Supabase connection is configured via `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` env vars.
+- Semantic search uses `nomic-embed-text:v1.5` for embeddings and `gemma4:31b-cloud` for extracting structured filters from natural language queries. Both run via local Ollama at `http://localhost:11434`.
+- Embeddings auto-generate on the API side when `search_text` is updated via PUT.
 After adding or updating a feature, update @doc/README.md to reflect the changes and add the new workflow to the AGENTS.md Common Workflows section.
 
 ## Common Workflows
